@@ -1,0 +1,13 @@
+run_id,test_id,mode,expected,observed,status,evidence_before,evidence_after,notes
+,TC01,M0,Đọc ghi theo ACL và không cảnh báo ngoài ngưỡng,,,,,E02/E05 · run thử riêng
+,TC02,M0,CL01 bị từ chối ghi Protected và hash giữ nguyên,,,,,E02/E04
+,TC03,M0,Quan sát rename passive và log thực tế,,,,,E03 · asset-004
+,TC04,M1,Active chặn cùng rename và tên cùng hash giữ nguyên,,,,,E03 · run mới
+,TC05,M2,Phát hiện ba fixture có marker và đối chiếu audit,,,,,E04/E05 · chỉ R001
+,TC06,M1,Hard quota 1 MiB giới hạn tệp thứ hai 600 KiB,,,,,E03 · QuotaTest
+,TC07,M2,CL01 không kết nối SMB mới và CL02 còn đọc được,,,,,E08
+,TC08,M0,Client không vào repo và backup_reader chỉ đọc,,,,,E01/E06
+,TC09,M3,Restore đúng ID đủ hash inventory ACL và quyền CL02,,,,,E07/E09
+,TC10,M3,Có timeline và các chỉ số kèm nguồn chứng cứ,,,,,E01–E09
+,TC11,M2,Dry-run và fixture không đúng đều không ghi,,,,,E10
+,TC12,M3,Định lượng tuổi B0 và phiên bản hợp lệ bị thiếu,,,,,E11

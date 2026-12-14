@@ -1,0 +1,14 @@
+evidence/*
+!evidence/.gitkeep
+__pycache__/
+*.py[cod]
+*.evtx
+*.log
+*.env
+.env*
+*.key
+*.pem
+*credentials*
+*password*
+.vscode/
+.idea/
